@@ -650,6 +650,79 @@ figcaption {
 }
 
 
+.essay {
+  max-width: 40rem;
+  margin-top: 2.4rem;
+}
+
+.essay-title {
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+  line-height: 1.08;
+  max-width: 46rem;
+}
+
+.essay p,
+.essay ul,
+.essay ol,
+.essay blockquote {
+  margin: 1.1rem 0 0;
+}
+
+.essay img {
+  width: 100%;
+  height: auto;
+}
+
+.essay h2 {
+  margin: 2.8rem 0 0;
+  line-height: 1.25;
+}
+
+.essay h3 {
+  margin-top: 2.2rem;
+}
+
+.essay ul,
+.essay ol {
+  padding-left: 1.4rem;
+}
+
+.essay ul {
+  list-style: disc;
+}
+
+.essay ol {
+  list-style: decimal;
+}
+
+.essay li + li {
+  margin-top: 0.45rem;
+}
+
+.essay a {
+  overflow-wrap: anywhere;
+}
+
+.essay blockquote {
+  border-left: 2px solid var(--barn);
+  padding-left: 1.1rem;
+}
+
+.essay blockquote p {
+  margin-top: 0;
+}
+
+.essay-map {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+.essay-note {
+  margin-top: 2.8rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+}
+
 footer {
   display: flex;
   flex-wrap: wrap;

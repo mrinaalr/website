@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ontologies, Machines, and Expanding the Possibilities of Inquiry. Mrinaal Ramachandran</title>
+  <meta name="description" content="How formal representations of concepts and relationships, alongside shared vocabularies for data, can help us team with machines to expand the possibilities of inquiry.">
+  <meta name="author" content="Mrinaal Ramachandran">
+  <link rel="canonical" href="https://mrinaalr.github.io/website/ontologies-machines-inquiry.html">
+  <meta property="og:title" content="Ontologies, Machines, and Expanding the Possibilities of Inquiry">
+  <meta property="og:description" content="How formal representations and shared vocabularies can help us team with machines to expand the possibilities of inquiry.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mrinaalr.github.io/website/ontologies-machines-inquiry.html">
+  <meta property="og:image" content="https://mrinaalr.github.io/website/caselinker-graph.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='5.5' fill='none' stroke='%231a211e' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-notes">
+  <a class="skip" href="#essay">Skip to the essay</a>
+  <div class="wrap">
+    <header class="mast">
+      <div class="mast-top">
+        <div class="who">
+          <p class="affiliation"><a href="index.html">Mrinaal Ramachandran</a></p>
+        </div>
+        <nav class="nav" aria-label="Page">
+          <a href="index.html#research">Research</a>
+          <a href="index.html#work">Work</a>
+          <a href="index.html#writing">Writing</a>
+          <a href="about.html">Background</a>
+          <a href="Mrinaal_Ramachandran_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+        </nav>
+      </div>
+      <h1 class="essay-title">Ontologies, Machines, and Expanding the Possibilities of Inquiry</h1>
+      <p class="quiet stack">December 2026. Also on <a href="https://medium.com/@mrinaalr/ontologies-machines-and-expanding-the-possibilities-of-inquiry-f78dac1f9a74" target="_blank" rel="noopener noreferrer">Medium</a>.</p>
+    </header>
+
+    <main class="essay" id="essay">
+      <figure>
+        <img src="caselinker-graph.jpg" width="1400" height="970" alt="A dense knowledge graph on a dark background. Thousands of small nodes radiate from a bright center, with separate clusters around the edge.">
+        <figcaption>A knowledge graph built from public case records with CaseLinker.</figcaption>
+      </figure>
+
+      <p>In this piece, I want to explore how <strong>formal representations</strong> of concepts and relationships, alongside <strong>shared vocabularies for data</strong>, can help us team with machines to <strong>expand the possibilities of inquiry.</strong></p>
+      <p>To this end, let’s explore these concepts:</p>
+      <ul>
+        <li>What is research?</li>
+        <li>The interpretation of information through representation.</li>
+        <li>How ontology-based knowledge representation could aid research questions.</li>
+      </ul>
+
+      <h2>Ontologies</h2>
+      <blockquote><p><em>“An ontology is a formal, explicit specification of a shared conceptualization.”</em> — Studer, Benjamins, and Fensel (1998)</p></blockquote>
+      <p><strong>That is not my own definition I promise,</strong> and it’s also not as scary as it sounds. Everyday concepts contain ambiguity. Expressing any sentiment or statement in a way that is precise, <em>or without ambiguity</em>, is extremely challenging.</p>
+      <p>Ontologies are one way to bridge that gap.</p>
+      <p>With a formal and explicit (aka precise) specification (description) of a shared conceptualization (idea), we can communicate real world concepts to other parties, which may include humans <em>or</em> machines!</p>
+      <p>A great example of this is the Cyber Domain Ontology: <a href="https://cyberdomainontology.org/">https://cyberdomainontology.org/</a>, an open-source project under the Linux Foundation with the extremely ambitious goal of <em>“standardized information representation across the cyber domain.”</em> Its core ontologies, the Unified Cyber Ontology (UCO) and the Cyber-investigation Analysis Standard Expression (CASE), provide ways to express cyber concepts including files, digital evidence, and communications precise enough that observations, data, and cyber phenomena can be communicated with <strong>shared meaning.</strong></p>
+      <p>This shared meaning can be interpreted by both humans <em>and</em> machines, for inference or research.</p>
+      <p>Of course, there is a lot to unpack here, and a lot of definitions that we glossed over in this illustration. As we try to unpack the ramifications with nerdy words like normalization and interoperability, I’d also like to plant a series of questions:</p>
+      <ol>
+        <li>Could this representation capture and structure data?</li>
+        <li>What does it mean to interpret information?</li>
+        <li>And of course, what is research, and what does it mean to investigate a research question?</li>
+      </ol>
+      <p>Anyways, back to ontologies. The way data and real-world concepts, especially those in the evolving cyber-domain, end up being expressed is heterogeneous. It varies, by nature, across systems, languages, regions, and time.</p>
+      <p>Instead of trying to force every tool, organization, or country to speak the same language, <strong><em>or even worse letting heterogeneity win</em></strong>, ontologists explore ways to <strong><em>map</em></strong> these diverse data sources and concepts into their shared vocabularies. This process, or mapping, which could be considered <em>normalization</em>, helps reduce ambiguity, inconsistency, and begins to promote shared meaning. A file is a file, regardless of whether it’s on a Mac or Windows. It has certain attributes, maybe a file path on the storage device, a user who created it, a date it was made. Expressing that data and all of the concepts that came with it via that shared vocabulary provides a common floor for communication, which in turn promotes interoperability, assuming mapping onto the language itself was rigorous of course.</p>
+      <p>A diagram may be :</p>
+      <p class="essay-map">file data A — — → ontology mapping ::: UCO:file class</p>
+      <p class="essay-map">file data B — — → ontology mapping ::: UCO:file class</p>
+      <p>Well now the separate entities are finally expressed in one language. And we can do what all people do with language: speak, <strong>exchange ideas</strong>, <em>and ask questions.</em></p>
+      <p>Hopefully question 1 (could this representation capture and structure data?) was sufficiently answered, though I’m sure we could explore mapping from messy data to standard vocabularies for much longer.</p>
+      <p>However, assuming we complete this mapping, how could machines interpret, and eventually speak this language with us?</p>
+
+      <h2>Interpretation of information through representation</h2>
+      <p>It would be a biblical sin to start this section without citing <strong>Claude Elwood Shannon</strong>.</p>
+      <p>In his 1948 paper, “A Mathematical Theory of Communication”, Shannon formalized information theory, creating a mathematical framework for quantifying information, and how it can be encoded, transmitted, and reconstructed, even in the presence of noise.</p>
+      <p>While revolutionary and downright inspiring, this work helped lay the foundation for understanding how information could be <em>transmitted</em>, without necessarily addressing what that information actually <em>means</em>.</p>
+      <p>As Shannon put it, “These semantic aspects of communication are irrelevant to the engineering problem.”</p>
+      <p>However, once we want to ask questions over data, <em>especially heterogeneous data using machines</em>, the semantics of communication become much more relevant.</p>
+      <p>As a result, we pivot from transmitting data towards trying to interpret it.</p>
+      <p>Ontologies shine here for two reasons. a) the explicit conceptualization (or precise way to represent ideas) allows us to begin to represent each concept by what it means and express it within a language. And b) that language can be spoken by anyone who’s taken the time to learn it.</p>
+      <p>This can be done through technologies such as RDF (Resource Description Framework) and OWL (Web Ontology Language), which provide formal ways to represent information and define the concepts and relationships that give it meaning<a href="#rdf-owl" aria-label="Note on RDF and OWL">*</a>.</p>
+      <p>Believe it or not, we covered most of the theoretical and conceptual ground for this! Data comes in all shapes and sizes, we can reduce (or normalize) it into a shared language, and a well-defined language could be reasoned over.</p>
+      <p>This “reasoning” itself is not thinking or “understanding” in any human, or even AI, sense of the word. Instead, the language provides a way for checking consistency against formally defined “grammar rules”, machine reasoning via logical inference, and the retrieval of answers through SPARQL queries.</p>
+
+      <h2>Which leads us to: what is research, and what does it mean to investigate a research question?</h2>
+      <blockquote><p>Research is a process of systematic inquiry that entails collection of data; documentation of critical information; and analysis and interpretation of that data/information, in accordance with suitable methodologies set by specific professional fields and academic disciplines. (Hampshire College)</p></blockquote>
+      <p>There are lots of ways to do research. However, a common shape to all research endeavors is:</p>
+      <p>a research problem that nags the investigator → some hypothesis or proposed approach to the problem → collecting data → checking the hypothesis → and either celebrating with a paper or a fancy award, or cursing the universe and starting the loop all over again.</p>
+      <p>Often this path is hazy and disappointingly non-linear.</p>
+      <p>However, simply relying on machines for the answers is insufficient, both academically and practically. As Terence Tao has recently observed and the AI-generated proofs in mathematics have demonstrated, reaching a solution means little if the results cannot be interpreted. Often, much of the sweat equity in that non-linear path allows us to determine the significance of the findings, its limitations, and what new questions arise from these findings.</p>
+      <p>Ontologies could support research in a very interesting way here. By allowing researchers to team with machines, express collected information through formal vocabularies, and run investigative queries, we can automate some of the more repetitive aspects of research and dedicate more time to exploring the problem from different angles.</p>
+      <p>This becomes particularly interesting when we consider questions that span multiple datasets or otherwise disconnected observations, domains, or schools of thought. A researcher might investigate whether two seemingly unrelated entities share a particular attribute, whether certain relationships occur repeatedly, or whether an observation connects to a broader pattern across the available information. These are not necessarily questions that would be easy to formulate, let alone investigate, when information remains scattered across incompatible representations.</p>
+      <p>More importantly, the value of this approach extends beyond making existing research processes more efficient. A well-constructed representation can expose relationships that were previously difficult to observe, suggest avenues for further investigation, and even help researchers formulate questions they had not initially considered.</p>
+      <p>None of this removes the childlike curiosity that makes research so rewarding. If anything, it amplifies it. These tools can expand the range of questions a researcher can ask, while giving them a way to team with a machine capable of exploring those questions across information that would otherwise be difficult to connect. The researcher can supply the steady (and hopefully consistent) stream of curiosity, judgment, and direction, while the machine helps connect the dots, test hunches, and uncover paths worth following.</p>
+
+      <h2>Limitations and Sources</h2>
+      <p>First, this article takes a practical and somewhat abstracted approach to knowledge representation. While this makes the subject more digestible, it necessarily removes much of the complexity and nuance involved in designing, implementing, and maintaining ontologies.</p>
+      <p>The mapping of information into an ontology is challenging. This could be done by hand, but is infeasible at any practical scale. Automated extraction and mapping can help, but they can also introduce false positives, incorrect classifications, and relationships that were never actually established by the original information.</p>
+      <p>Second, an ontology is ultimately a representation of how we conceptualize a particular domain. Someone has to decide which concepts to include, which distinctions matter, and how those concepts relate to one another. These decisions introduce assumptions into the representation. If an important concept or relationship is omitted, the resulting system may be unable to express certain research questions at all. In this sense, representation can expand the possibilities for research while simultaneously placing boundaries around the questions that can be asked.</p>
+      <p>This reinforces the value of the human contribution. Researchers must remain responsible for the assumptions embedded in their representations, the quality of the information they investigate, and the conclusions they draw from it.</p>
+      <p>There is, of course, no perfect representation of the world, much to my chagrin. However, each abstraction opens up its own possibilities for inquiry. And with them, new ways for researchers to investigate, understand, and make sense of the problems around us.</p>
+
+      <h3>Sources</h3>
+      <ol>
+        <li>Hampshire College. (n.d.). <a href="https://www.hampshire.edu/offices/office-dean-faculty/irb-research-human-subjects/irb-general-information/what-research">What is research?</a>. Office of the Dean of Faculty.</li>
+        <li>Studer, R., Benjamins, V. R., &amp; Fensel, D. (1998). <a href="https://doi.org/10.1016/S0169-023X(97)00056-6">Knowledge engineering: Principles and methods</a>. <em>Data &amp; Knowledge Engineering, 25</em>(1–2), 161–197.</li>
+        <li><a href="https://cyberdomainontology.org/index.html">Cyber Domain Ontology (CDO).</a></li>
+        <li>Shannon, C. E. (1948). <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">A mathematical theory of communication</a>. <em>The Bell System Technical Journal, 27</em>(3), 379–423.</li>
+        <li>World Wide Web Consortium. (2014). <a href="https://www.w3.org/TR/rdf11-concepts/">RDF 1.1 concepts and abstract syntax</a>. W3C Recommendation.</li>
+        <li>W3C OWL Working Group. (2012). <a href="https://www.w3.org/TR/owl2-overview/">OWL 2 Web Ontology Language: Document overview (Second Edition)</a>. W3C Recommendation.</li>
+        <li>Harris, S., &amp; Seaborne, A. (2013). <a href="https://www.w3.org/TR/sparql11-query/">SPARQL 1.1 query language</a>. World Wide Web Consortium Recommendation.</li>
+        <li>Tao, T. (2026, October 22). <a href="https://doi.org/10.1038/d41586-026-03389-1">Can maths survive AI?</a>. <em>Nature, 658</em>, 1103.</li>
+      </ol>
+
+      <section class="essay-note" id="rdf-owl">
+        <p>*to expand on how RDF and OWL’s core components allow expression of concepts for machine inference, here are the relevant elements and definitions:</p>
+        <ul>
+          <li>Classes. This can be the set of concepts, categories, and things. For example, <em>a car, bird, and train</em> can be expressed as classes. We can create sub-classes, for example a <strong>Sedan</strong> could be a <strong>sub-class</strong> of a <strong>car</strong>, <em>an eagle is a sub-class of bird</em>, etc.</li>
+          <li>Instances. Specific objects can be instantiated by a class. For example, a Honda Accord 2016 can be one instance. The owner, Bob, could be another. Each collected data point of interest can be represented by instances of defined classes.</li>
+          <li>Properties. Each class’ relationships and attributes can also be represented. This includes the <em>Object Properties</em>, which link one instance to another. For example the Honda Accord can be connected to owner Bob. The class could also have <em>Datatype Properties</em>. For example, the color, model year, and VIN as attributes.</li>
+        </ul>
+        <p>Finally, we can define a set of axioms and rules for what makes sense within the language. For example, it makes sense to say all cars have engines, but that doesn't mean or imply everything with an engine is a car.</p>
+        <p>Congratulations, if you have a set of <em>classes, properties, and rules</em>, you built an ontology. And you aren’t alone. There are thousands of public ontologies, with the most notable including the Gene Ontology (<a href="https://geneontology.org">https://geneontology.org</a>), Schema.org (<a href="https://schema.org">https://schema.org</a>), and SNOMED CT (<a href="https://www.snomed.org">https://www.snomed.org</a>).</p>
+        <p>There has also been effort on turning data into graphs / ontologies. Some notable open-source projects and papers are</p>
+        <ul>
+          <li>R2RML, the W3C standard for mapping relational databases into RDF (Das, Sundara, &amp; Cyganiak, 2012): <a href="https://www.w3.org/TR/r2rml/">https://www.w3.org/TR/r2rml/</a></li>
+          <li>DBpedia, which extracts structured knowledge from Wikipedia into a public knowledge graph (Auer et al., 2007): <a href="https://www.dbpedia.org">https://www.dbpedia.org</a></li>
+          <li>Knowledge Vault, Google’s web-scale approach to building knowledge graphs through automated extraction (Dong et al., 2014): <a href="https://dl.acm.org/doi/10.1145/2623330.2623623">https://dl.acm.org/doi/10.1145/2623330.2623623</a></li>
+          <li>GraphRAG, Microsoft’s open-source pipeline that uses LLMs to build knowledge graphs from unstructured text (Edge et al., 2024): <a href="https://github.com/microsoft/graphrag">https://github.com/microsoft/graphrag</a></li>
+          <li>CASE-UCO-SDK, an open-source toolkit and MCP server that lets developers and AI agents build, map, and validate CASE/UCO graphs from source data: <a href="https://github.com/vulnmaster/CASE-UCO-SDK">https://github.com/vulnmaster/CASE-UCO-SDK</a></li>
+        </ul>
+        <p>Building all of this into an “end-to-end.. data in.. represent via ontology.. graph out.. one shot” research pipeline is an open challenge :)</p>
+      </section>
+    </main>
+
+    <footer>
+      <a href="index.html">Front page</a>
+      <a href="mailto:mramachandra@umass.edu">mramachandra@umass.edu</a>
+      <a href="https://github.com/mrinaalr" rel="me noopener noreferrer" target="_blank">GitHub</a>
+      <p class="copy">2026</p>
+    </footer>
+  </div>
+</body>
+</html>
