@@ -651,35 +651,26 @@ figcaption {
 
 
 .essay {
-  max-width: 40rem;
-  margin-top: 2.4rem;
+  margin-top: 1.8rem;
+}
+
+.page-essay .mast {
+  padding-bottom: 1.4rem;
+  border-bottom: 3px double var(--ink);
 }
 
 .essay-title {
-  font-size: clamp(1.9rem, 4vw, 2.7rem);
-  line-height: 1.08;
-  max-width: 46rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.03;
+  max-width: none;
+  text-wrap: balance;
 }
 
 .essay p,
 .essay ul,
 .essay ol,
 .essay blockquote {
-  margin: 1.1rem 0 0;
-}
-
-.essay img {
-  width: 100%;
-  height: auto;
-}
-
-.essay h2 {
-  margin: 2.8rem 0 0;
-  line-height: 1.25;
-}
-
-.essay h3 {
-  margin-top: 2.2rem;
+  margin: 0 0 0.95rem;
 }
 
 .essay ul,
@@ -696,31 +687,138 @@ figcaption {
 }
 
 .essay li + li {
-  margin-top: 0.45rem;
+  margin-top: 0.4rem;
 }
 
 .essay a {
   overflow-wrap: anywhere;
 }
 
-.essay blockquote {
-  border-left: 2px solid var(--barn);
-  padding-left: 1.1rem;
+.essay img {
+  width: 100%;
+  height: auto;
 }
 
-.essay blockquote p {
+.essay figcaption {
+  margin-bottom: 1.4rem;
+}
+
+.essay-intro > p:first-child {
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+.essay-columns > h2 {
+  margin: 1.3rem 0 0;
+  padding: 1.1rem 0 0.9rem;
+  border-top: 1px solid var(--ink);
+  font-size: clamp(1.35rem, 2.6vw, 1.8rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.essay-columns > h2:first-child {
   margin-top: 0;
 }
 
-.essay-map {
-  font-family: var(--mono);
-  font-size: 0.82rem;
+.essay-columns > blockquote {
+  margin: 0.7rem 0 1.7rem;
+  padding: 0.1rem 0 0.1rem 1.1rem;
+  border-left: 3px solid var(--ink);
+  font-size: 1.2rem;
+  line-height: 1.45;
 }
 
-.essay-note {
-  margin-top: 2.8rem;
-  padding-top: 0.4rem;
+.essay blockquote p {
+  margin: 0;
+}
+
+.essay blockquote .essay-cite {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.essay .essay-questions {
+  margin: 0.9rem 0 1.7rem;
+  padding: 0.1rem 0 0.1rem 2.5rem;
+  border-left: 3px solid var(--ink);
+  font-weight: 700;
+}
+
+.essay-diagram {
+  margin: 0.9rem 0 1.7rem;
+  padding: 0.1rem 0 0.1rem 1.1rem;
+  border-left: 3px solid var(--ink);
+}
+
+.essay .essay-map {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.88rem;
+}
+
+.essay .essay-map + .essay-map {
+  margin-top: 0.6rem;
+}
+
+.essay-small {
+  margin-top: 1.4rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--ink);
+  font-size: 0.92rem;
+}
+
+.essay-sources {
+  padding-top: 0.9rem;
   border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.essay-sources h3 {
+  margin-bottom: 0.6rem;
+}
+
+.essay p,
+.essay li {
+  text-wrap: pretty;
+}
+
+@media (min-width: 860px) {
+  .essay-lead {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 2.4rem;
+    align-items: start;
+  }
+
+  .essay-columns,
+  .essay-small {
+    columns: 2;
+    column-gap: 2.4rem;
+    column-rule: 1px solid var(--line);
+  }
+
+  .essay-columns {
+    font-size: 1.05rem;
+  }
+
+  .essay-columns > h2,
+  .essay-columns > blockquote {
+    column-span: all;
+  }
+
+  .essay p,
+  .essay li,
+  .essay-questions,
+  .essay-diagram,
+  .essay-sources {
+    break-inside: avoid;
+  }
+
+  .essay-leadin {
+    break-after: avoid;
+  }
 }
 
 footer {
